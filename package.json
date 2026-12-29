@@ -1,6 +1,6 @@
 {
   "name": "@qiaomu/dsh-radio",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "description": "乔木电台 · DSH 插件：在 DeepSeek Harness 里收听全球直播电台，五种播放器环境、场景频道、本地口味记忆。",
   "type": "module",
   "license": "GPL-3.0-or-later",
@@ -91,6 +91,6 @@
   },
   "engines": {
     "node": "^24.22.3 || >=26.13.1",
-    "dsh": "0.4.0-rc.1"
+    "dsh": "0.4.0-rc.1 || 0.4.0-rc.2"
   }
 }
